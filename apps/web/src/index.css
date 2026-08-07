@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 5%;
+    --card: 45 100% 96%;
+    --card-foreground: 0 0% 5%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 5%;
+    --primary: 12 74% 51%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 100% 96%;
+    --secondary-foreground: 0 0% 5%;
+    --muted: 45 40% 94%;
+    --muted-foreground: 0 0% 38%;
+    --accent: 44 96% 48%;
+    --accent-foreground: 0 0% 5%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 15% 88%;
+    --input: 30 15% 86%;
+    --ring: 12 74% 51%;
+    --radius: 1.25rem;
+    --cream: 45 100% 96%;
+    --olive: 70 71% 23%;
+    --lime: 76 44% 56%;
+  }
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: hsl(var(--foreground));
+  background: #fff;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: "Baloo 2", "Inter", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.marquee-track {
+  animation: marquee 26s linear infinite;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
